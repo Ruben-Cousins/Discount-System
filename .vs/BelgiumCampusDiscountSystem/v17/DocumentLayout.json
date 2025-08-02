@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|c:\\users\\reube\\documents\\belgiumcampusdiscountsystemfinal (2)\\belgiumcampusdiscountsystemfinal\\belgiumcampusdiscountsystemfinal\\belgiumcampusdiscountsystem\\belgiumcampusdiscountsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|solutionrelative:belgiumcampusdiscountsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\belgiumcampusdiscountsystem\\studentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|solutionrelative:belgiumcampusdiscountsystem\\studentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\belgiumcampusdiscountsystem\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB342F7F-A613-480F-B953-F1C1D1EB7FD3}|BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem.csproj|solutionrelative:belgiumcampusdiscountsystem\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentData.cs",
+              "DocumentMoniker": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\StudentData.cs",
+              "RelativeDocumentMoniker": "BelgiumCampusDiscountSystem\\StudentData.cs",
+              "ToolTip": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\StudentData.cs",
+              "RelativeToolTip": "BelgiumCampusDiscountSystem\\StudentData.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwGkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T12:14:05.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\Student.cs",
+              "RelativeDocumentMoniker": "BelgiumCampusDiscountSystem\\Student.cs",
+              "ToolTip": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\Student.cs",
+              "RelativeToolTip": "BelgiumCampusDiscountSystem\\Student.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T12:14:03.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BelgiumCampusDiscountSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\reube\\Documents\\BelgiumCampusDiscountSystemFinal (2)\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystemFinal\\BelgiumCampusDiscountSystem\\BelgiumCampusDiscountSystem\\Program.cs",
+              "RelativeToolTip": "BelgiumCampusDiscountSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T20:00:19.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
